@@ -1,0 +1,29 @@
+{
+  "name": "casualqr",
+  "version": "1.9.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node tools/build.mjs && node tools/local.mjs",
+    "test": "node --test tests/logic.test.mjs tests/server.test.mjs reporting/report.test.mjs tests/reader.test.mjs tests/import.test.mjs tests/release.test.mjs tests/mobile.test.mjs tests/check-live.test.mjs tests/event.test.mjs",
+    "verify": "npm run build && npm test && npm run smoke",
+    "accounts": "node tools/accounts.mjs",
+    "check": "node tools/preflight.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "demo": "node tools/build.mjs && node tools/local.mjs --demo",
+    "configure": "node tools/configure.mjs",
+    "gitcheck": "node tools/gitcheck.mjs",
+    "check:first": "node tools/preflight.mjs --first",
+    "share": "node tools/build.mjs && node tools/share.mjs",
+    "check:live": "node tools/check-live.mjs",
+    "event": "node tools/event.mjs"
+  },
+  "description": "Mobile event attendance and meal orders with QR check-in, XLSX and CSV.",
+  "devDependencies": {
+    "wrangler": "4.175.0"
+  }
+}

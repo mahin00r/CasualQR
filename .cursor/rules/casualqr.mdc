@@ -1,0 +1,10 @@
+---
+description: Maintain CasualQR and teach its owner how the system works.
+alwaysApply: true
+---
+- Start by reading CasualQR-Cursor-Deploy.md and README.md. State the expected user behaviour and smallest relevant change. Work on one requested milestone at a time.
+- Edit src/ and tools/. The generated public/ directory and src/version.js are build outputs. Production uses Workers and D1. Local Node SQLite is an adapter for rehearsal only. Use the four fixed staff accounts, no public registration.
+- Keep the API same-origin and enforce staff access on the server. Never return a roster from a public call. No hardcoded secrets, logs of request bodies, third-party scripts or external QR services. Use only synthetic records. Do not read credentials or real exports.
+- Keep the database authoritative. One submitted phone per event. Only admins can approve or change menus. Test denial cases, retries and held quantities. Read docs/Excel-import.md before changing the import or export. Keep selected registration fields private to admins. Do not send the original workbook or optional columns to Google Sheets. Test both XLSX and CSV input and reconcile exported quantities with the dashboard.
+- Add new numbered D1 migrations. Never rewrite an applied migration. Prefer additive changes compatible with the previous app. Preserve leading zeroes, Bengali digits and Dhaka timestamps.
+- Use npm run verify for local tests. It uses temporary synthetic credentials only. Keep npm run share, npm run demo and persistent logins in the owner’s private terminal. Explain results, limitations, changed files and a phone test. Do not run persistent password generation, remote migrations, deployment, Git pushes, destructive resets or external messages on your own.

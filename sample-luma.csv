@@ -1,0 +1,9 @@
+name,phone_number,approval_status
+Nadia Islam,01700000048,approved
+Nusrat Jahan,+8801700000003,approved
+Rafi Ahmed,01700000004,going
+Rafi Ahmed,01700000005,approved
+Tania Noor,,approved
+Pending Example,01700000006,pending
+Waitlist Example,01700000007,waitlist
+Cancelled Example,01700000008,cancelled
